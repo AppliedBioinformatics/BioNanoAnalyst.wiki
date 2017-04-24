@@ -1,1 +1,1 @@
-Welcome to the BioNanoAnalyst wiki!
+This is a tutorial page helping users to quickly get familiar with BioNanoAnalyst.
