@@ -30,7 +30,7 @@ For this option, a raw BioNano bnx file obtained from BioNano Irys platform is r
 
 6. After the "Job status" indicates "Finished", the tabs in the top right panel show the results of mapping for each stop of the workflow, as a table of summary statistics and as a pie chart. A plot of the mapping results across all sites analysed is available via the bottom panel.
 
-7. To view the summary mapping plot for a contig of interest, select a contig from the drop-down menu in the "Mapping Plot" panel. A copy of the plot shown can be saved to a specified directory; alternatively all contig plots can be saved using the "Save all plots" button.
+7. To view the summary mapping plot for a contig of interest, select a contig from the drop-down menu in the "Mapping Plot" panel. A copy of the plot shown can be saved to a specified directory; alternatively all contig plots can be saved using the "Save all plots" button. You may also save a gff3 file into a selected directory, which contains all information reported by BioNanoAnalyst by clicking the "save quality report" button.
 
 Setting up an analysis using raw BioNano data:
 1. BioNanoAnalyst provides two options for analysing BioNano data in Linux/Unix system and macOS system. If you want to use raw BioNano data (Option 1), please download the BioNano tools "Assembler", "RefAligner" and the "scripts" folder from BioNano Genomics:
