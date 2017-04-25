@@ -34,5 +34,5 @@ For this option, a raw BioNano bnx file obtained from BioNano Irys platform is r
 
 Setting up an analysis using raw BioNano data:
 1. BioNanoAnalyst provides two options for analysing BioNano data in Linux/Unix system and macOS system. If you want to use raw BioNano data (Option 1), please download the BioNano tools "Assembler", "RefAligner" and the "scripts" folder from BioNano Genomics:
-http://bionanogenomics.com/support/software-updates/
+http://www.bnxinstall.com/RefAlignerAssembler and http://www.bnxinstall.com/Scripts
 2. Install or decompress "Assembler" and "RefAligner" on your local computer and move them into a single folder, making sure the applications are not renamed and are executable. The folder containing these applications will need to be indicated under Option 1 -> Settings -> Tools for the analysis to run.
