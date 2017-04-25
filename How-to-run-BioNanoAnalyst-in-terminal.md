@@ -1,7 +1,7 @@
 This is a tutorial page helping users to quickly get familiar with BioNanoAnalyst.
 
 Steps:
-1. Select a reference genome in fasta format (required). 
+1. Select a reference genome in fasta/fa/fna format (required). 
 2. Option 1 is not available in Windows system. If using raw BioNano reads (Option 1), please make sure "scripts" folder, "Assembler" and " RefAligner"  are avaiable in your computer (see below for more detailed instructions). 
 For this option, a raw BioNano bnx file obtained from BioNano Irys platform is required. After importing the bnx file and setting the parameters, the assembly and alignment will be started. Note: this step can take a while based on your input files and the chosen settings. We recommend to run this step on a cluster if you have a big dataset (>100Mb). For your convenience, you may use our another script to run this: https://github.com/AppliedBioinformatics/runBNG.
 3. If using aligned BioNano data (Option 2), an xmap file and the corresponding reference cmap and query cmap files are needed.
