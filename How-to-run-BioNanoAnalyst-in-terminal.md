@@ -3,7 +3,7 @@ This is a tutorial page helping users to quickly get familiar with BioNanoAnalys
 Steps:
 1. Select a reference genome in fasta format (required). 
 2. Option 1 is not available in Windows system. If using raw BioNano reads (Option 1), please make sure "scripts" folder, "Assembler" and " RefAligner"  are avaiable in your computer (see below for more detailed instructions). 
-For this option, a raw BioNano bnx file obtained from BioNano Irys platform is required. After importing the bnx file and setting the parameters, the assembly and alignment will be started. Note: this step can take a while based on your input files and the chosen settings.
+For this option, a raw BioNano bnx file obtained from BioNano Irys platform is required. After importing the bnx file and setting the parameters, the assembly and alignment will be started. Note: this step can take a while based on your input files and the chosen settings. We recommend to run this step on a cluster if you have a big dataset (>100Mb). For your convenience, you may use our another script to run this: https://github.com/AppliedBioinformatics/runBNG.
 3. If using aligned BioNano data (Option 2), an xmap file and the corresponding reference cmap and query cmap files are needed.
 4. Before beginning the analysis, a confidence score should be specified (≥0).
 5. To start the analysis, click the "Analyse" button, BioNanoAnalyst will run and the "Job status" panel will immediately show the job status as "Running" in blue colour or "Finished" in green colour. Note: When BioNanoAnalyst is running, it may temporarily stop responding due to the heavy computing load. If this occurs, please let BioNanoAnalyst run and do not perform any action within the program.
