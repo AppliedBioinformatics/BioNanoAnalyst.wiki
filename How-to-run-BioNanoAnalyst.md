@@ -11,11 +11,13 @@ For this option, a raw BioNano bnx file obtained from BioNano Irys platform is r
 4. Before beginning the analysis, a confidence score should be specified (≥0). Usually, we recommend a confidence score between 10-20. Users can adjust this number depending on their own mapping quality. 
 Below is a table interpreting a confidence score and its association with the quality of nucleotide mappings from the comparison between hg19_chr1 and all contigs from 24/05/2000 assembly which were used to build chr1. The method was to digest hg19_chr1 and all contigs _in silico_ using _BspQI_ to get cmap files and then use hg19_chr1.cmap as a ref cmap and ctgs.cmap as a query map to map them using RefAligner. After getting an xmap file, we used blastn to align each contig with chr1 in their mapped regions under corresponding confidence score and got a table as showing blew. In blastn result, we only selected the top hit with an identity rate>=99%, Evalue ~0. Note: The table below provides a tested result for users to see the trend of matched sequence size with the corresponding confidence score. To decided which confidence score should be used, users may visually check the mapping quality or check the xmap file. The tricky thing is if using a large confidence score, information below this selected confidence score will be hidden, which means users may lose many mappings in the result. A proper confidence score is really depended on the research purpose that users want to achieve.
 <pre>
+  Overall:
   Mapping ctgs_chr1_to_hg19_chr1
   Min_confidence_score: 12.25
   Max_confidence_score: 544.78
   Total_number_of_mapping: 109
   Total_refer_mapped_length: 95146336 bp
+
   confidence_score average_mapping_size(bp)*     confidence_score  map_left(%)  total_ref_mapped_len (bp)
    [10, 15)         66393                         >=10              100.00       95146336
    [15,20)          70402                         >=15              90.83        93835874
@@ -28,6 +30,7 @@ Below is a table interpreting a confidence score and its association with the qu
    [50,55)          240851                        >=50              38.53        78516942
    [55,60)          188613                        >=55              33.94        75394112
     >=60            235605                        >=60              32.11        74036462
+   
    *Result from BLASTN best/top hit
 </pre>
 
