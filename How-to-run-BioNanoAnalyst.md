@@ -16,18 +16,18 @@ Below is a table interpreting a confidence score and its association with the qu
   Max_confidence: 544.78
   Total number of mapping: 109
   Totsl refer mapped size: 95146336 bp
-  *confidence_score average_mapping_size(bp)       *confidence_score  map_left(%)  ref_mapped_len
-   [10, 15)         66393                           >=10              100.00       95146336
-   [15,20)          70402                           >=15              90.83        93835874
-   [20,25)          102637                          >=20              77.98        91670481
-   [25,30)          111613                          >=25              69.72        90008858
-   [30,35)          194000                          >=30              57.80        86644558
-   [35,40)          197171                          >=35              50.46        84090226
-   [40,45)          167396                          >=40              45.87        82112264
-   [45,50)          202646                          >=45              41.28        79622104
-   [50,55)          240851                          >=50              38.53        78516942
-   [55,60)          188613                          >=55              33.94        75394112
-    >=60            235605                          >=60              32.11        74036462
+  *confidence_score average_mapping_size(bp)     *confidence_score  map_left(%)  ref_mapped_len
+   [10, 15)         66393                         >=10              100.00       95146336
+   [15,20)          70402                         >=15              90.83        93835874
+   [20,25)          102637                        >=20              77.98        91670481
+   [25,30)          111613                        >=25              69.72        90008858
+   [30,35)          194000                        >=30              57.80        86644558
+   [35,40)          197171                        >=35              50.46        84090226
+   [40,45)          167396                        >=40              45.87        82112264
+   [45,50)          202646                        >=45              41.28        79622104
+   [50,55)          240851                        >=50              38.53        78516942
+   [55,60)          188613                        >=55              33.94        75394112
+    >=60            235605                        >=60              32.11        74036462
 </pre>
 
 5. To start the analysis, click the "Analyse" button, BioNanoAnalyst will run and the "Job status" panel will immediately show the job status as "Running" in blue colour or "Finished" in green colour. Note: When BioNanoAnalyst is running, it may temporarily stop responding due to the heavy computing load. If this occurs, please let BioNanoAnalyst run and do not perform any action within the program.
