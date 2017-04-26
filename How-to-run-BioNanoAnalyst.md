@@ -11,19 +11,17 @@ For this option, a raw BioNano bnx file obtained from BioNano Irys platform is r
 4. Before beginning the analysis, a confidence score should be specified (≥0). Usually, we recommend a confidence score between 10-20. Users can adjust this number depending on their own mapping quality. A beta test result from our in-house datasets related to confidence score and quality of the sequence assembly is here: 
 <pre>
 *confidence_score mapping_rate(%) E-value
- 0
- 5
- 10
- 15
- 20
- 25
- 30
- 35
- 40
- 45
- 50
- 55
- 60
+ [10,15)
+ [15,20)
+ [20,25)
+ [25,30)
+ [30,35)
+ [35,40)
+ [40,45)
+ [45,50)
+ [50,55)
+ [55,60)
+ >=60
 </pre>
 
 5. To start the analysis, click the "Analyse" button, BioNanoAnalyst will run and the "Job status" panel will immediately show the job status as "Running" in blue colour or "Finished" in green colour. Note: When BioNanoAnalyst is running, it may temporarily stop responding due to the heavy computing load. If this occurs, please let BioNanoAnalyst run and do not perform any action within the program.
